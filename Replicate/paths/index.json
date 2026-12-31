@@ -1,0 +1,1081 @@
+{
+  "engineVersion": 6,
+  "experiment": "fixed-step-refinement-redo",
+  "complete": true,
+  "generatedAt": "2026-09-06T00:01:58.709Z",
+  "provenance": {
+    "datasetId": "noaa-oscar-third-degree-native-2014-2018",
+    "fieldSha256": "d3f6054918b79c7757e1b35317ee45bac97f0825a406fd8975d7bf25c0f4d149",
+    "manifestSha256": "cc0cf67ccdc7e188eb0ddb98a7555089e46bf8b5bfafeeb31899bf1b9ec50dfd",
+    "nativeSourceSha256": "5b13a72df8dc5283d0fe52cd771090951025676c20d3febc21fe16c61e25a7a2",
+    "executableSha256": "f2ab7052696ec211b585fcb35202f32200d8a87951b936042fb4043015797b68",
+    "stepsHours": [
+      0.25,
+      0.125,
+      0.0625,
+      0.03125,
+      0.015625
+    ],
+    "selectiveExtraStepsHours": [
+      0.0078125,
+      0.00390625,
+      0.001953125,
+      0.0009765625
+    ],
+    "maxThreads": 4,
+    "displayCadenceHours": 48,
+    "seedPolicy": "Every original member retained; identical starts, releases, targets, archive bytes and physics. No reseeding, coastal fill or input tuning.",
+    "gatePolicy": "Three successive distances strictly below1km across the latest four completed solutions; endpoint and sampled full-path gates reported separately."
+  },
+  "summary": {
+    "members": 1440,
+    "minimumStepHoursUsed": 0.0009765625,
+    "maximumFinalStepHoursUsed": 0.015625,
+    "finestComplete": 245,
+    "finestCompleteUnsampleable": 0,
+    "endpointGatePassed": 137,
+    "pathGatePassed": 124,
+    "bothGatesPassed": 124,
+    "finestRoundtripsAttempted": 245,
+    "finestRoundtripsComplete": 216,
+    "elapsedMs": 860257.818979,
+    "acceptedAlsoPassReturn": 106,
+    "acceptedReturnFlags": 18,
+    "acceptedTracks": 124
+  },
+  "criterion": "Latest four runs all complete with sampleable target endpoints; all three successive endpoint and sampled48h full-path maximum differences strictly below1km.",
+  "items": [
+    {
+      "id": "official-01",
+      "path": "official-01.json",
+      "members": 72,
+      "complete": 50,
+      "stopCounts": {
+        "complete": 50,
+        "refinement-limit": 6,
+        "masked-or-domain": 16
+      }
+    },
+    {
+      "id": "official-02",
+      "path": "official-02.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 64,
+        "refinement-limit": 8
+      }
+    },
+    {
+      "id": "official-03",
+      "path": "official-03.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 69,
+        "refinement-limit": 3
+      }
+    },
+    {
+      "id": "official-04",
+      "path": "official-04.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-05",
+      "path": "official-05.json",
+      "members": 72,
+      "complete": 22,
+      "stopCounts": {
+        "refinement-limit": 10,
+        "masked-or-domain": 40,
+        "complete": 22
+      }
+    },
+    {
+      "id": "official-06",
+      "path": "official-06.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-07",
+      "path": "official-07.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-08",
+      "path": "official-08.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-09",
+      "path": "official-09.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-10",
+      "path": "official-10.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-11",
+      "path": "official-11.json",
+      "members": 72,
+      "complete": 5,
+      "stopCounts": {
+        "masked-or-domain": 53,
+        "complete": 5,
+        "refinement-limit": 14
+      }
+    },
+    {
+      "id": "official-12",
+      "path": "official-12.json",
+      "members": 72,
+      "complete": 5,
+      "stopCounts": {
+        "masked-or-domain": 53,
+        "complete": 5,
+        "refinement-limit": 14
+      }
+    },
+    {
+      "id": "official-15",
+      "path": "official-15.json",
+      "members": 72,
+      "complete": 5,
+      "stopCounts": {
+        "masked-or-domain": 53,
+        "complete": 5,
+        "refinement-limit": 14
+      }
+    },
+    {
+      "id": "official-16",
+      "path": "official-16.json",
+      "members": 72,
+      "complete": 15,
+      "stopCounts": {
+        "masked-or-domain": 42,
+        "complete": 15,
+        "refinement-limit": 15
+      }
+    },
+    {
+      "id": "official-18",
+      "path": "official-18.json",
+      "members": 72,
+      "complete": 15,
+      "stopCounts": {
+        "masked-or-domain": 42,
+        "complete": 15,
+        "refinement-limit": 15
+      }
+    },
+    {
+      "id": "official-19",
+      "path": "official-19.json",
+      "members": 72,
+      "complete": 6,
+      "stopCounts": {
+        "masked-or-domain": 47,
+        "refinement-limit": 19,
+        "complete": 6
+      }
+    },
+    {
+      "id": "official-20",
+      "path": "official-20.json",
+      "members": 72,
+      "complete": 1,
+      "stopCounts": {
+        "masked-or-domain": 69,
+        "refinement-limit": 2,
+        "complete": 1
+      }
+    },
+    {
+      "id": "official-22",
+      "path": "official-22.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 71,
+        "refinement-limit": 1
+      }
+    },
+    {
+      "id": "official-26",
+      "path": "official-26.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    },
+    {
+      "id": "official-27",
+      "path": "official-27.json",
+      "members": 72,
+      "complete": 0,
+      "stopCounts": {
+        "masked-or-domain": 72
+      }
+    }
+  ],
+  "returnDiagnostics": {
+    "accepted": {
+      "attempted": 124,
+      "complete": 118,
+      "failed": 6,
+      "medianKm": 0.00014684087284416942,
+      "maxKm": 309.1858298349896,
+      "above1km": 12,
+      "failedMembers": [
+        {
+          "key": "official-16/66",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1455083416.40625,
+          "lastPointDistanceFromReleaseKm": 410.7757777577079,
+          "stepHours": 0.001953125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/66",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1455083416.40625,
+          "lastPointDistanceFromReleaseKm": 410.7757777577079,
+          "stepHours": 0.001953125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/5",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462678730.859375,
+          "lastPointDistanceFromReleaseKm": 160.69292866575182,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/17",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464214190.625,
+          "lastPointDistanceFromReleaseKm": 558.4800396568385,
+          "stepHours": 0.00390625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/29",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464473250,
+          "lastPointDistanceFromReleaseKm": 589.3050966939405,
+          "stepHours": 0.0078125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/41",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1456890060.9375,
+          "lastPointDistanceFromReleaseKm": 1354.1168365042504,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        }
+      ],
+      "largestCompleted": [
+        {
+          "key": "official-16/31",
+          "status": "complete",
+          "returnErrorKm": 309.1858298349896,
+          "endTime": 1465725600,
+          "lastPointDistanceFromReleaseKm": 309.1858298349896,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-18/31",
+          "status": "complete",
+          "returnErrorKm": 309.1858298349896,
+          "endTime": 1465725600,
+          "lastPointDistanceFromReleaseKm": 309.1858298349896,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-16/30",
+          "status": "complete",
+          "returnErrorKm": 92.6946404957316,
+          "endTime": 1465725600,
+          "lastPointDistanceFromReleaseKm": 92.6946404957316,
+          "stepHours": 0.001953125,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-18/30",
+          "status": "complete",
+          "returnErrorKm": 92.6946404957316,
+          "endTime": 1465725600,
+          "lastPointDistanceFromReleaseKm": 92.6946404957316,
+          "stepHours": 0.001953125,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-05/36",
+          "status": "complete",
+          "returnErrorKm": 72.59062564729426,
+          "endTime": 1459339200,
+          "lastPointDistanceFromReleaseKm": 72.59062564729426,
+          "stepHours": 0.001953125,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-05/33",
+          "status": "complete",
+          "returnErrorKm": 63.71614429603218,
+          "endTime": 1459335600,
+          "lastPointDistanceFromReleaseKm": 63.71614429603218,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-16/58",
+          "status": "complete",
+          "returnErrorKm": 16.25947552327996,
+          "endTime": 1465758000,
+          "lastPointDistanceFromReleaseKm": 16.25947552327996,
+          "stepHours": 0.0078125,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-18/58",
+          "status": "complete",
+          "returnErrorKm": 16.25947552327996,
+          "endTime": 1465758000,
+          "lastPointDistanceFromReleaseKm": 16.25947552327996,
+          "stepHours": 0.0078125,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-16/37",
+          "status": "complete",
+          "returnErrorKm": 16.081855655928578,
+          "endTime": 1465732800,
+          "lastPointDistanceFromReleaseKm": 16.081855655928578,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-18/37",
+          "status": "complete",
+          "returnErrorKm": 16.081855655928578,
+          "endTime": 1465732800,
+          "lastPointDistanceFromReleaseKm": 16.081855655928578,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        }
+      ]
+    },
+    "all_finest_complete": {
+      "attempted": 245,
+      "complete": 216,
+      "failed": 29,
+      "medianKm": 0.027922637174205317,
+      "maxKm": 5326.845222954865,
+      "above1km": 65,
+      "failedMembers": [
+        {
+          "key": "official-11/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-11/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-11/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/22",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461255243.75,
+          "lastPointDistanceFromReleaseKm": 226.12824341189727,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/38",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1463777377.734375,
+          "lastPointDistanceFromReleaseKm": 139.5289088272873,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/61",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461962081.25,
+          "lastPointDistanceFromReleaseKm": 817.4569156348156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/66",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1455083416.40625,
+          "lastPointDistanceFromReleaseKm": 410.7757777577079,
+          "stepHours": 0.001953125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/22",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461255243.75,
+          "lastPointDistanceFromReleaseKm": 226.12824341189727,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/38",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1463777377.734375,
+          "lastPointDistanceFromReleaseKm": 139.5289088272873,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/61",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461962081.25,
+          "lastPointDistanceFromReleaseKm": 817.4569156348156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/66",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1455083416.40625,
+          "lastPointDistanceFromReleaseKm": 410.7757777577079,
+          "stepHours": 0.001953125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/5",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462678730.859375,
+          "lastPointDistanceFromReleaseKm": 160.69292866575182,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/12",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465866126.5625,
+          "lastPointDistanceFromReleaseKm": 249.0387298760851,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/16",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1454764925.390625,
+          "lastPointDistanceFromReleaseKm": 1432.0060777383567,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/17",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464214190.625,
+          "lastPointDistanceFromReleaseKm": 558.4800396568385,
+          "stepHours": 0.00390625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/18",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462147200,
+          "lastPointDistanceFromReleaseKm": 770.3186085216181,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/26",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461289928.90625,
+          "lastPointDistanceFromReleaseKm": 267.1663063549486,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/29",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464473250,
+          "lastPointDistanceFromReleaseKm": 589.3050966939405,
+          "stepHours": 0.0078125,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/40",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465213102.734375,
+          "lastPointDistanceFromReleaseKm": 707.0173423426902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/41",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1456890060.9375,
+          "lastPointDistanceFromReleaseKm": 1354.1168365042504,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/42",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1456726735.546875,
+          "lastPointDistanceFromReleaseKm": 1509.324355272799,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/51",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461029385.9375,
+          "lastPointDistanceFromReleaseKm": 524.2321797999714,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/70",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1453916601.5625,
+          "lastPointDistanceFromReleaseKm": 1451.2208323057907,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        }
+      ],
+      "largestCompleted": [
+        {
+          "key": "official-19/30",
+          "status": "complete",
+          "returnErrorKm": 5326.845222954865,
+          "endTime": 1466416800,
+          "lastPointDistanceFromReleaseKm": 5326.845222954865,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/31",
+          "status": "complete",
+          "returnErrorKm": 2065.438962159749,
+          "endTime": 1466416800,
+          "lastPointDistanceFromReleaseKm": 2065.438962159749,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/43",
+          "status": "complete",
+          "returnErrorKm": 1961.1542220191645,
+          "endTime": 1466431200,
+          "lastPointDistanceFromReleaseKm": 1961.1542220191645,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-20/34",
+          "status": "complete",
+          "returnErrorKm": 1676.108290788941,
+          "endTime": 1466506800,
+          "lastPointDistanceFromReleaseKm": 1676.108290788941,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-11/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-12/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-15/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/58",
+          "status": "complete",
+          "returnErrorKm": 823.3297353324638,
+          "endTime": 1466449200,
+          "lastPointDistanceFromReleaseKm": 823.3297353324638,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/8",
+          "status": "complete",
+          "returnErrorKm": 659.8319340546218,
+          "endTime": 1466388000,
+          "lastPointDistanceFromReleaseKm": 659.8319340546218,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-11/30",
+          "status": "complete",
+          "returnErrorKm": 438.08381681336357,
+          "endTime": 1465207200,
+          "lastPointDistanceFromReleaseKm": 438.08381681336357,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        }
+      ]
+    },
+    "refinement_limit": {
+      "attempted": 121,
+      "complete": 98,
+      "failed": 23,
+      "medianKm": 1.1825202246201711,
+      "maxKm": 5326.845222954865,
+      "above1km": 53,
+      "failedMembers": [
+        {
+          "key": "official-11/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-11/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-11/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-12/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/57",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462255632.421875,
+          "lastPointDistanceFromReleaseKm": 1337.7757166446156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/60",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1464919727.34375,
+          "lastPointDistanceFromReleaseKm": 24.80826369549902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-15/69",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465120905.46875,
+          "lastPointDistanceFromReleaseKm": 17.748075495670367,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/22",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461255243.75,
+          "lastPointDistanceFromReleaseKm": 226.12824341189727,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/38",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1463777377.734375,
+          "lastPointDistanceFromReleaseKm": 139.5289088272873,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-16/61",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461962081.25,
+          "lastPointDistanceFromReleaseKm": 817.4569156348156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/22",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461255243.75,
+          "lastPointDistanceFromReleaseKm": 226.12824341189727,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/38",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1463777377.734375,
+          "lastPointDistanceFromReleaseKm": 139.5289088272873,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-18/61",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461962081.25,
+          "lastPointDistanceFromReleaseKm": 817.4569156348156,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/12",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465866126.5625,
+          "lastPointDistanceFromReleaseKm": 249.0387298760851,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/16",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1454764925.390625,
+          "lastPointDistanceFromReleaseKm": 1432.0060777383567,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/18",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1462147200,
+          "lastPointDistanceFromReleaseKm": 770.3186085216181,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/26",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461289928.90625,
+          "lastPointDistanceFromReleaseKm": 267.1663063549486,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/40",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1465213102.734375,
+          "lastPointDistanceFromReleaseKm": 707.0173423426902,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/42",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1456726735.546875,
+          "lastPointDistanceFromReleaseKm": 1509.324355272799,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/51",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1461029385.9375,
+          "lastPointDistanceFromReleaseKm": 524.2321797999714,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        },
+        {
+          "key": "official-19/70",
+          "status": "masked-or-domain",
+          "returnErrorKm": null,
+          "endTime": 1453916601.5625,
+          "lastPointDistanceFromReleaseKm": 1451.2208323057907,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": null
+        }
+      ],
+      "largestCompleted": [
+        {
+          "key": "official-19/30",
+          "status": "complete",
+          "returnErrorKm": 5326.845222954865,
+          "endTime": 1466416800,
+          "lastPointDistanceFromReleaseKm": 5326.845222954865,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/31",
+          "status": "complete",
+          "returnErrorKm": 2065.438962159749,
+          "endTime": 1466416800,
+          "lastPointDistanceFromReleaseKm": 2065.438962159749,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/43",
+          "status": "complete",
+          "returnErrorKm": 1961.1542220191645,
+          "endTime": 1466431200,
+          "lastPointDistanceFromReleaseKm": 1961.1542220191645,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-20/34",
+          "status": "complete",
+          "returnErrorKm": 1676.108290788941,
+          "endTime": 1466506800,
+          "lastPointDistanceFromReleaseKm": 1676.108290788941,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-11/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-12/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-15/48",
+          "status": "complete",
+          "returnErrorKm": 1166.349938293928,
+          "endTime": 1465228800,
+          "lastPointDistanceFromReleaseKm": 1166.349938293928,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/58",
+          "status": "complete",
+          "returnErrorKm": 823.3297353324638,
+          "endTime": 1466449200,
+          "lastPointDistanceFromReleaseKm": 823.3297353324638,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-19/8",
+          "status": "complete",
+          "returnErrorKm": 659.8319340546218,
+          "endTime": 1466388000,
+          "lastPointDistanceFromReleaseKm": 659.8319340546218,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        },
+        {
+          "key": "official-11/30",
+          "status": "complete",
+          "returnErrorKm": 438.08381681336357,
+          "endTime": 1465207200,
+          "lastPointDistanceFromReleaseKm": 438.08381681336357,
+          "stepHours": 0.0009765625,
+          "endpointSampleable": true
+        }
+      ]
+    }
+  },
+  "finalizedAt": "2026-09-06T00:07:14.776Z"
+}

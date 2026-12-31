@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "official-01",
+    "officialItem": 1,
+    "title": "Right flaperon",
+    "location": "Saint-André coast, Réunion",
+    "country": "France",
+    "lat": -20.921222,
+    "lon": 55.667614,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2015-07-29",
+    "datePrecision": "day",
+    "classification": "confirmed",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 1; Malaysian 2018 safety report Table 1.12A and Appendix 1.12A-1 / A-2. Discovery is not necessarily first beaching. Table calls this Saint-Denis; the official GIS marker is at the Saint-André coast. The published GIS coordinate is used for mapping.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 1, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=186"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 1",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D1&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item1_LaReunion.jpg"
+  },
+  {
+    "id": "official-02",
+    "officialItem": 2,
+    "title": "Right wing No. 7 flap support fairing",
+    "location": "Daghatane Beach",
+    "country": "Mozambique",
+    "lat": -24.095897,
+    "lon": 35.497964,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2015-12-27",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 2; Malaysian 2018 safety report Table 1.12A and Appendix 1.12B. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 2, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=186"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 2",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D2&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item2_Flap%20fairing%20stencils.jpg"
+  },
+  {
+    "id": "official-03",
+    "officialItem": 3,
+    "title": "Right horizontal stabiliser panel — NO STEP",
+    "location": "Paluma Sandbank, Vilankulo",
+    "country": "Mozambique",
+    "lat": -22.088592,
+    "lon": 35.519022,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-02-27",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 3; Malaysian 2018 safety report Table 1.12A and Appendix 1.12B. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 3, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=187"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 3",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D3&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item3_Horizontal%20Stabilizer%20stencils%20and%20fastener.jpg"
+  },
+  {
+    "id": "official-04",
+    "officialItem": 4,
+    "title": "Engine nose cowl — Rolls-Royce marking",
+    "location": "Mossel Bay",
+    "country": "South Africa",
+    "lat": -34.090669,
+    "lon": 22.147,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-03-22",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 4; Malaysian 2018 safety report Table 1.12A and Appendix 1.12C. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 4, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=187"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 4",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D4&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item4_annotations%20removed.jpg"
+  },
+  {
+    "id": "official-05",
+    "officialItem": 5,
+    "title": "Door R1 stowage closet panel",
+    "location": "Rodrigues Island",
+    "country": "Mauritius",
+    "lat": -19.740692,
+    "lon": 63.469203,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-03-30",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 5; Malaysian 2018 safety report Table 1.12A and Appendix 1.12C. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 5, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=188"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 5",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D5&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/figure-2_annotations-removed.jpg"
+  },
+  {
+    "id": "official-06",
+    "officialItem": 6,
+    "title": "Engine fan cowling, right-hand panel",
+    "location": "South of Chidenguele",
+    "country": "Mozambique",
+    "lat": -25.0363,
+    "lon": 33.93429,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-04-24",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 6; Malaysian 2018 safety report Table 1.12A and Appendix 1.12D. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 6, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=188"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 6",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D6&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item6_Chidenguele.jpg"
+  },
+  {
+    "id": "official-07",
+    "officialItem": 7,
+    "title": "Possible wing-to-body fairing",
+    "location": "Anvil Bay, Chemucane",
+    "country": "Mozambique",
+    "lat": -26.359475,
+    "lon": 32.933344,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-04-30",
+    "datePrecision": "day",
+    "classification": "likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 7; Malaysian 2018 safety report Table 1.12A and Appendix 1.12E. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 7, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=189"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 7",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D7&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item7_AnvilBay.jpg"
+  },
+  {
+    "id": "official-08",
+    "officialItem": 8,
+    "title": "No. 1 flap support fairing tail cone",
+    "location": "Gris Gris Beach",
+    "country": "Mauritius",
+    "lat": -20.524719,
+    "lon": 57.530938,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-05-24",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 8; Malaysian 2018 safety report Table 1.12A and Appendix 1.12F. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 8, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=189"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 8",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D8&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item8_GrisGris.jpg"
+  },
+  {
+    "id": "official-09",
+    "officialItem": 9,
+    "title": "Left wing trailing edge panel",
+    "location": "Macenta Peninsula",
+    "country": "Mozambique",
+    "lat": -25.864389,
+    "lon": 32.746892,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-05-22",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 9; Malaysian 2018 safety report Table 1.12A and Appendix 1.12G. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 9, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=190"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 9",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D9&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item9_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-10",
+    "officialItem": 10,
+    "title": "Left outboard flap section",
+    "location": "Ilot Bernache",
+    "country": "Mauritius",
+    "lat": -20.024,
+    "lon": 57.700319,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-05-10",
+    "datePrecision": "day",
+    "classification": "confirmed",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 10; Malaysian 2018 safety report Table 1.12A and Appendix 1.12H. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 10, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=190"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 10",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D10&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item10_IlotBernache.jpg"
+  },
+  {
+    "id": "official-11",
+    "officialItem": 11,
+    "title": "Seat back trim around IFE monitor",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.840378,
+    "lon": 49.961111,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-06",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 11; Malaysian 2018 safety report Table 1.12A and Appendix 1.12I. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 11, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=191"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 11",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D11&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item11_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-12",
+    "officialItem": 12,
+    "title": "Possible wing or horizontal stabiliser bottom panel",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.840378,
+    "lon": 49.961111,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-06",
+    "datePrecision": "day",
+    "classification": "likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 12; Malaysian 2018 safety report Table 1.12A and Appendix 1.12J. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 12, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=191"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 12",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D12&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item12_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-13",
+    "officialItem": 13,
+    "title": "Unidentified fragment — official item 13",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.802686,
+    "lon": 49.976783,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-12",
+    "datePrecision": "conflicting day",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 13; Malaysian 2018 safety report Table 1.12A and Appendix 1.12K. Discovery is not necessarily first beaching. Date discrepancy: Table 1.12A says 12 June, while section 1.12.3 says 6 June. Both are preserved.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 13, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=192"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 13",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D13&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item13_RiakeBeach.jpg",
+    "alternativeDiscoveryDates": [
+      "2016-06-06",
+      "2016-06-12"
+    ]
+  },
+  {
+    "id": "official-14",
+    "officialItem": 14,
+    "title": "Unidentified fragment — official item 14",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.791097,
+    "lon": 49.981736,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-12",
+    "datePrecision": "conflicting day",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 14; Malaysian 2018 safety report Table 1.12A and Appendix 1.12L. Discovery is not necessarily first beaching. Date discrepancy: Table 1.12A says 12 June, while section 1.12.3 says 6 June. Both are preserved.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 14, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=192"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 14",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D14&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item14_RiakeBeach.jpg",
+    "alternativeDiscoveryDates": [
+      "2016-06-06",
+      "2016-06-12"
+    ]
+  },
+  {
+    "id": "official-15",
+    "officialItem": 15,
+    "title": "Right wing trailing edge panel",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.840378,
+    "lon": 49.961111,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-06",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 15; Malaysian 2018 safety report Table 1.12A and Appendix 1.12G. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 15, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=193"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 15",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D15&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item15_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-16",
+    "officialItem": 16,
+    "title": "Cabin interior panel",
+    "location": "Antsiraka Beach",
+    "country": "Madagascar",
+    "lat": -16.848056,
+    "lon": 49.811667,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-12",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 16; Malaysian 2018 safety report Table 1.12A and Appendix 1.12M. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 16, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=193"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 16",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D16&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item16_AntsirakaBeach.jpg"
+  },
+  {
+    "id": "official-17",
+    "officialItem": 17,
+    "title": "Unidentified fragment — official item 17",
+    "location": "Antsiraka Beach",
+    "country": "Madagascar",
+    "lat": -16.849167,
+    "lon": 49.8075,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-12",
+    "datePrecision": "day",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 17; Malaysian 2018 safety report Table 1.12A and Appendix 1.12M. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 17, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=194"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 17",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D17&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item17_AntsirakaBeach.jpg"
+  },
+  {
+    "id": "official-18",
+    "officialItem": 18,
+    "title": "Right forward nose landing gear door",
+    "location": "Antsiraka Beach",
+    "country": "Madagascar",
+    "lat": -16.848056,
+    "lon": 49.811667,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-12",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 18; Malaysian 2018 safety report Table 1.12A and Appendix 1.12N. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 18, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=194"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 18",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D18&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item18_AntsirakaBeach.jpg"
+  },
+  {
+    "id": "official-19",
+    "officialItem": 19,
+    "title": "Right outboard flap section",
+    "location": "Pemba Island",
+    "country": "Tanzania",
+    "lat": -5.089447,
+    "lon": 39.871628,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-20",
+    "datePrecision": "conflicting day",
+    "classification": "confirmed",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 19; Malaysian 2018 safety report Table 1.12A and Appendix 1.12O. Discovery is not necessarily first beaching. Date discrepancy: Table 1.12A says 20 June, whereas section 1.12.3 says 21 June. An ATSB press statement gives 23 June 2016; all three reported dates are retained.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 19, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=195"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 19",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D19&outFields=*&f=pjson"
+      },
+      {
+        "title": "ATSB press statement with 23 June discovery date",
+        "url": "https://www.atsb.gov.au/statements/2022/joint-media-release-further-aircraft-debris-examined-part-mh370-investigation"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item19_Flap%20lower%20overall.jpg",
+    "alternativeDiscoveryDates": [
+      "2016-06-20",
+      "2016-06-21",
+      "2016-06-23"
+    ]
+  },
+  {
+    "id": "official-20",
+    "officialItem": 20,
+    "title": "Right aft wing-to-body fairing",
+    "location": "Kosi Bay mouth, KwaZulu-Natal",
+    "country": "South Africa",
+    "lat": -26.897894,
+    "lon": 32.880719,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-06-21",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 20; Malaysian 2018 safety report Table 1.12A and Appendix 1.12P. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 20, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=195"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 20",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D20&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item20_KosiBay.jpg"
+  },
+  {
+    "id": "official-21",
+    "officialItem": 21,
+    "title": "Unidentified fragment — official item 21",
+    "location": "Northern KwaZulu-Natal",
+    "country": "South Africa",
+    "lat": -26.897894,
+    "lon": 32.880719,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-07-18",
+    "datePrecision": "day",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 21; Malaysian 2018 safety report Table 1.12A and Appendix 1.12Q. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 21, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=196"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 21",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D21&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item21_NorthernKwaZuluNatal.jpg"
+  },
+  {
+    "id": "official-22",
+    "officialItem": 22,
+    "title": "Right vertical stabiliser panel",
+    "location": "Linga Linga Beach",
+    "country": "Mozambique",
+    "lat": -23.698533,
+    "lon": 35.416047,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-08-26",
+    "datePrecision": "day",
+    "classification": "almost certain",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 22; Malaysian 2018 safety report Table 1.12A and Appendix 1.12R. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 22, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=196"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 22",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D22&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item22_LingaLingaBeach.jpg"
+  },
+  {
+    "id": "official-23",
+    "officialItem": 23,
+    "title": "Unidentified fragment — official item 23",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.791097,
+    "lon": 49.981736,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-10",
+    "datePrecision": "month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 23; Malaysian 2018 safety report Table 1.12A and Appendix 1.12S. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 23, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=197"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 23",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D23&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item23_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-24",
+    "officialItem": 24,
+    "title": "Unidentified fragment — official item 24",
+    "location": "Sainte-Luce",
+    "country": "Madagascar",
+    "lat": -24.783333,
+    "lon": 47.183333,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate Sainte-Luce cape locality from gazetteer, not a measured debris discovery coordinate.",
+    "discovered": "2016-02",
+    "datePrecision": "month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 24; Malaysian 2018 safety report Table 1.12A and Appendix 1.12T. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 24, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=197"
+      },
+      {
+        "title": "NGA gazetteer: Cap Sainte-Luce (locality approximation)",
+        "url": "https://geographic.org/geographic_names/name.php?c=madagascar&fid=3822&uni=-327161"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "official-25",
+    "officialItem": 25,
+    "title": "Unidentified fragment — official item 25",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.840378,
+    "lon": 49.961111,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-07",
+    "datePrecision": "month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 25; Malaysian 2018 safety report Table 1.12A and Appendix 1.12U. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 25, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=198"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 25",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D25&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": false,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item25_RiakeBeach.jpg"
+  },
+  {
+    "id": "official-26",
+    "officialItem": 26,
+    "title": "Right aileron fragment",
+    "location": "Nautilus Bay",
+    "country": "South Africa",
+    "lat": -34.210262,
+    "lon": 21.984528,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2016-12-23",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 26; Malaysian 2018 safety report Table 1.12A and Appendix 1.12V. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 26, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=198"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 26",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D26&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item26_NautilusBay.jpg"
+  },
+  {
+    "id": "official-27",
+    "officialItem": 27,
+    "title": "Right wing No. 7 flap support fairing fragment",
+    "location": "Mpame Beach",
+    "country": "South Africa",
+    "lat": -33.438836,
+    "lon": 27.228911,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Published WGS84 coordinate in Geoscience Australia / Malaysia MOT debris GIS. The publisher explicitly says positions are indicative only; this is not a surveyed recovery coordinate.",
+    "discovered": "2017-01-27",
+    "datePrecision": "day",
+    "classification": "highly likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Official inventory item 27; Malaysian 2018 safety report Table 1.12A and Appendix 1.12W. Discovery is not necessarily first beaching.",
+    "sources": [
+      {
+        "title": "Malaysia 2018 safety report, item 27, Table 1.12A",
+        "url": "https://www.mot.gov.my/en/AAIB%20Statistic%20%20Accident%20Report%20Document/2014/8mac14.pdf#page=199"
+      },
+      {
+        "title": "Geoscience Australia / Malaysia MOT debris GIS, item 27",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer/0/query?where=ItemID%3D27&outFields=*&f=pjson"
+      }
+    ],
+    "simulationDefault": true,
+    "imageUrl": "https://mh370-storymap.ausseabed.gov.au/Item27_MpameBeach.jpg"
+  },
+  {
+    "id": "official-28",
+    "officialItem": 28,
+    "title": "Unidentified triangular composite fragment",
+    "location": "Antongil Bay",
+    "country": "Madagascar",
+    "lat": -15.75,
+    "lon": 49.85,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named locality / bay marker; no exact recovery coordinate in the examination report. Antongil Bay markers represent the bay as a whole.",
+    "discovered": null,
+    "datePrecision": "range",
+    "discoveryRange": {
+      "start": "2016",
+      "end": "2017",
+      "label": "Between late 2016 and late 2017"
+    },
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Handed to Malaysia on 30 November 2018. Discovery time is approximate and distinct from handover. No conclusive MH370 identification in the official examination.",
+    "sources": [
+      {
+        "title": "Malaysian debris examination update, 30 December 2018, item 28",
+        "url": "https://www.mot.gov.my/my/Laporan%20MH%20370/Debris%20Examination%20Report%20-%20Updated%2030%20dec%202018.pdf"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "official-29",
+    "officialItem": 29,
+    "title": "Unidentified composite panel with fastener",
+    "location": "Antongil Bay",
+    "country": "Madagascar",
+    "lat": -15.75,
+    "lon": 49.85,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named locality / bay marker; no exact recovery coordinate in the examination report. Antongil Bay markers represent the bay as a whole.",
+    "discovered": null,
+    "datePrecision": "range",
+    "discoveryRange": {
+      "start": "2016",
+      "end": "2017",
+      "label": "Between late 2016 and late 2017"
+    },
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Handed to Malaysia on 30 November 2018. Discovery time is approximate and distinct from handover. No conclusive MH370 identification in the official examination.",
+    "sources": [
+      {
+        "title": "Malaysian debris examination update, 30 December 2018, item 29",
+        "url": "https://www.mot.gov.my/my/Laporan%20MH%20370/Debris%20Examination%20Report%20-%20Updated%2030%20dec%202018.pdf"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "official-30",
+    "officialItem": 30,
+    "title": "Unidentified possible interior sandwich panel",
+    "location": "Riake Beach, Nosy Boraha",
+    "country": "Madagascar",
+    "lat": -16.840378,
+    "lon": 49.961111,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Uses published GA Riake Beach locality marker; not an item-specific recovery coordinate.",
+    "discovered": "2018-08",
+    "datePrecision": "month",
+    "discoveryRange": null,
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Handed to Malaysia on 30 November 2018. Discovery time is approximate and distinct from handover. No conclusive MH370 identification in the official examination.",
+    "sources": [
+      {
+        "title": "Malaysian debris examination update, 30 December 2018, item 30",
+        "url": "https://www.mot.gov.my/my/Laporan%20MH%20370/Debris%20Examination%20Report%20-%20Updated%2030%20dec%202018.pdf"
+      },
+      {
+        "title": "Geoscience Australia Riake Beach locality marker",
+        "url": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/Possible_MH370_Debris_Recovered/FeatureServer"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "official-31",
+    "officialItem": 31,
+    "title": "Boeing cabin floor panel with placard",
+    "location": "Sandravinany",
+    "country": "Madagascar",
+    "lat": -24.04381,
+    "lon": 47.4401,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named locality / bay marker; no exact recovery coordinate in the examination report. Antongil Bay markers represent the bay as a whole.",
+    "discovered": null,
+    "datePrecision": "range",
+    "discoveryRange": {
+      "start": "2016",
+      "end": "2017",
+      "label": "Between late 2016 and late 2017"
+    },
+    "classification": "likely",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Handed to Malaysia on 30 November 2018. Discovery time is approximate and distinct from handover. Boeing floor-panel identity is supported by a surviving placard; official MH370 attribution is likely, not confirmed. The official attribution also considers existing drift modelling, which is not used to seed this app.",
+    "sources": [
+      {
+        "title": "Malaysian debris examination update, 30 December 2018, item 31",
+        "url": "https://www.mot.gov.my/my/Laporan%20MH%20370/Debris%20Examination%20Report%20-%20Updated%2030%20dec%202018.pdf"
+      },
+      {
+        "title": "Sandravinany locality (OpenStreetMap / GeoNames)",
+        "url": "https://mapcarta.com/14459330"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "official-32",
+    "officialItem": 32,
+    "title": "Unidentified small composite panel",
+    "location": "Sainte-Luce",
+    "country": "Madagascar",
+    "lat": -24.783333,
+    "lon": 47.183333,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named locality / bay marker; no exact recovery coordinate in the examination report. Antongil Bay markers represent the bay as a whole.",
+    "discovered": null,
+    "datePrecision": "range",
+    "discoveryRange": {
+      "start": "2016",
+      "end": "2017",
+      "label": "Between late 2016 and late 2017"
+    },
+    "classification": "unidentified",
+    "assessmentAuthority": "Malaysian ICAO Annex 13 investigation",
+    "assessmentType": "official",
+    "notes": "Handed to Malaysia on 30 November 2018. Discovery time is approximate and distinct from handover. No conclusive MH370 identification in the official examination.",
+    "sources": [
+      {
+        "title": "Malaysian debris examination update, 30 December 2018, item 32",
+        "url": "https://www.mot.gov.my/my/Laporan%20MH%20370/Debris%20Examination%20Report%20-%20Updated%2030%20dec%202018.pdf"
+      },
+      {
+        "title": "NGA gazetteer: Cap Sainte-Luce",
+        "url": "https://geographic.org/geographic_names/name.php?c=madagascar&fid=3822&uni=-327161"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "reported-maroantsetra-2016",
+    "officialItem": null,
+    "title": "Possible engine vortex-generator base fragment",
+    "location": "Maroantsetra Beach, Antongil Bay",
+    "country": "Madagascar",
+    "lat": -15.445,
+    "lon": 49.745,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2016-09",
+    "datePrecision": "month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "reported",
+    "notes": "Larger of two consular-custody pieces announced August 2017; approximately 27 × 12 inches. Independently proposed as an engine vortex-generator base. Reported transferred to Malaysia September 2019; no official examination result located. A later independent report gives 1 September 2016, while the original announcement gives September only.",
+    "sources": [
+      {
+        "title": "Iannello / Gibson report of two consular pieces, August 2017",
+        "url": "https://mh370.radiantphysics.com/2017/08/"
+      },
+      {
+        "title": "Gibson and Godfrey 2022, page 22",
+        "url": "https://www.dropbox.com/scl/fi/y582x174wfz5ke8qa9zx1/Debris-Analysis-Main-landing-Gear-Trunnion-Door-Panel-12th-December-2022.pdf?rlkey=uympzpvk84d3hrrsl74dj671w&dl=0"
+      },
+      {
+        "title": "Gibson account: delivery in September 2019",
+        "url": "https://www.airlineratings.com/articles/new-images-mh370-debris-revealed-wreck-hunter"
+      }
+    ],
+    "simulationDefault": false,
+    "reported": "2017-08-28",
+    "claimedClassification": "possible MH370; independent identification"
+  },
+  {
+    "id": "reported-antsiraka-2016",
+    "officialItem": null,
+    "title": "Small consular-custody composite fragment",
+    "location": "Antsiraka Beach",
+    "country": "Madagascar",
+    "lat": -16.848056,
+    "lon": 49.811667,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2016-09",
+    "datePrecision": "approximate month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "reported",
+    "notes": "Smaller of two separate pieces reported August 2017, about 12 × 12 inches and 3/8 inch thick. Found around September 2016. Aviation origin was considered possible. No official examination result located; not the official June 2016 items at this beach.",
+    "sources": [
+      {
+        "title": "Iannello / Gibson report of consular pieces, August 2017",
+        "url": "https://mh370.radiantphysics.com/2017/08/"
+      }
+    ],
+    "simulationDefault": false,
+    "reported": "2017-08-28"
+  },
+  {
+    "id": "reported-praia-rocha-2016",
+    "officialItem": null,
+    "title": "Unidentified honeycomb panel — McQuade report",
+    "location": "Praia da Rocha, Inhambane coast",
+    "country": "Mozambique",
+    "lat": -23.929083,
+    "lon": 35.5255,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Reported S 23°55′44.7″ E 35°31′31.8″ in an independent 22 August 2016 public find report; accuracy not verified.",
+    "discovered": "2016-08-19",
+    "datePrecision": "conflicting day",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "reported",
+    "notes": "Reported by Barry McQuade. Independent source gives 19 August 2016; a contemporary location tweet gives 18 August. No official identification located. Discovery coordinate was publicly reported in DMS, not independently surveyed for this catalogue.",
+    "sources": [
+      {
+        "title": "Gibson and Godfrey 2022, page 21",
+        "url": "https://www.dropbox.com/scl/fi/y582x174wfz5ke8qa9zx1/Debris-Analysis-Main-landing-Gear-Trunnion-Door-Panel-12th-December-2022.pdf?rlkey=uympzpvk84d3hrrsl74dj671w&dl=0"
+      },
+      {
+        "title": "Contemporary compilation quoting Exner and Tilsley find reports",
+        "url": "https://www.inquisitr.com/malaysia-airlines-flight-mh370-50-new-debris-pieces"
+      }
+    ],
+    "simulationDefault": false,
+    "alternativeDiscoveryDates": [
+      "2016-08-18",
+      "2016-08-19"
+    ]
+  },
+  {
+    "id": "reported-jeffreys-2020",
+    "officialItem": null,
+    "title": "Possible right inboard wing spoiler",
+    "location": "Jeffreys Bay",
+    "country": "South Africa",
+    "lat": -34.05,
+    "lon": 24.93,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2020-08",
+    "datePrecision": "month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "reported",
+    "notes": "Found August 2020 and analysed publicly in March 2021. Exner and Thompson independently identify a Boeing 777 right-wing spoiler and assess MH370 as almost certain. This is an independent assessment; no published official serial-number confirmation was located.",
+    "sources": [
+      {
+        "title": "Independent Group examination announcement, March 2021",
+        "url": "https://mh370.radiantphysics.com/2021/03/07/two-new-reports-on-mh370-debris-suggest-a-high-speed-final-descent/"
+      },
+      {
+        "title": "Independent report announcement",
+        "url": "https://www.mh370search.com/2021/03/08/new-debris-analysis-a-potential-game-changer/"
+      }
+    ],
+    "simulationDefault": false,
+    "claimedClassification": "almost certain (Independent Group)",
+    "reported": "2021-03-07"
+  },
+  {
+    "id": "reported-tataly-2017",
+    "officialItem": null,
+    "title": "Tataly composite panel — disputed identification",
+    "location": "Antsiraka Peninsula south beach",
+    "country": "Madagascar",
+    "lat": -16.862289,
+    "lon": 49.726188,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Coordinate reported by Gibson and Godfrey for the 2017 find; no independent survey/accuracy verification.",
+    "discovered": "2017-03",
+    "datePrecision": "reported month",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "disputed report",
+    "notes": "Fisherman reportedly found it ashore in March 2017; Gibson inspected it in the fisherman’s yard on 17 November 2022. Initially claimed to be a landing-gear door, later proposed as a flap/slat. Other investigators dispute an aircraft origin and discuss yacht debris. No official MH370 identification located. The 2022 date is not a beach-arrival date.",
+    "sources": [
+      {
+        "title": "Gibson and Godfrey original discovery report, pages 1–3",
+        "url": "https://www.dropbox.com/scl/fi/y582x174wfz5ke8qa9zx1/Debris-Analysis-Main-landing-Gear-Trunnion-Door-Panel-12th-December-2022.pdf?rlkey=uympzpvk84d3hrrsl74dj671w&dl=0"
+      },
+      {
+        "title": "Authors’ revised interpretation, December 2023",
+        "url": "https://www.mh370search.com/2023/12/07/new-clues/"
+      },
+      {
+        "title": "Competing technical identification analysis",
+        "url": "https://mh370.radiantphysics.com/2022/12/18/new-mh370-debris-not-from-landing-gear-door/"
+      }
+    ],
+    "simulationDefault": false,
+    "reported": "2022-11-17",
+    "claimedClassification": "almost certain claimed by Gibson/Godfrey; disputed"
+  },
+  {
+    "id": "reported-broken-o-2017",
+    "officialItem": null,
+    "title": "Broken O composite panel — disputed identification",
+    "location": "Antsiraka Peninsula south beach",
+    "country": "Madagascar",
+    "lat": -16.86,
+    "lon": 49.76,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2017",
+    "datePrecision": "year",
+    "classification": "unidentified",
+    "assessmentAuthority": "Independent reporting; no official MH370 finding located",
+    "assessmentType": "disputed report",
+    "notes": "Reported as found on the same south beach in 2017 and first publicised in 2019. Independent claims variously propose a nose-door or tail component; other investigators propose yacht debris. No official MH370 identification located. Marker represents the beach, not an exact find point.",
+    "sources": [
+      {
+        "title": "Public report describing 2017 find and 2019 reporting",
+        "url": "https://www.airlineratings.com/articles/mh370-debris-confirmed-in-new-report"
+      },
+      {
+        "title": "Authors’ revised interpretation, December 2023",
+        "url": "https://www.mh370search.com/2023/12/07/new-clues/"
+      },
+      {
+        "title": "Competing technical identification analysis",
+        "url": "https://mh370.radiantphysics.com/2022/12/18/new-mh370-debris-not-from-landing-gear-door/"
+      }
+    ],
+    "simulationDefault": false,
+    "reported": "2019",
+    "claimedClassification": "almost certain claimed by Godfrey; disputed"
+  },
+  {
+    "id": "excluded-augusta-2014",
+    "officialItem": null,
+    "title": "Riveted material — excluded by ATSB",
+    "location": "Coast approximately 10 km east of Augusta, Western Australia",
+    "country": "Australia",
+    "lat": -34.35,
+    "lon": 115.28,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2014-04",
+    "datePrecision": "month",
+    "classification": "excluded",
+    "assessmentAuthority": "ATSB",
+    "assessmentType": "official exclusion",
+    "notes": "Reported to police on 23 April 2014; some accounts say found several days earlier. ATSB assessed photographs and excluded a connection to MH370. Reports describe multiple fragments but available item-level descriptions do not support separating them reliably.",
+    "sources": [
+      {
+        "title": "ATSB examination conclusion",
+        "url": "https://www.atsb.gov.au/statements/2022/unidentified-material-highly-unlikely-be-mh370"
+      },
+      {
+        "title": "Contemporary recovery report, 23 April 2014",
+        "url": "https://www.perthnow.com.au/wa/malaysia-airlines-plane-missing-australian-transport-safety-bureau-investigating-if-mh370-link-to-debris-washed-up-near-augusta-ng-fff7af126d8b45622d21f6f56b86991b"
+      }
+    ],
+    "simulationDefault": false,
+    "reported": "2014-04-23",
+    "reportGroup": true
+  },
+  {
+    "id": "excluded-kangaroo-2016",
+    "officialItem": null,
+    "title": "Composite NO STEP panel — excluded by ATSB",
+    "location": "Kangaroo Island, South Australia",
+    "country": "Australia",
+    "lat": -35.9,
+    "lon": 137.25,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2016-06",
+    "datePrecision": "month",
+    "classification": "excluded",
+    "assessmentAuthority": "ATSB",
+    "assessmentType": "official exclusion",
+    "notes": "Reported in early June 2016 and recovered by ATSB on 9 June. ATSB excluded MH370 because construction details, stencil and paint were inconsistent. No exact beach locality was established by the sources used here; marker is an island reference only.",
+    "sources": [
+      {
+        "title": "ATSB Operational Search final report, printed pages 111–112",
+        "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=127"
+      },
+      {
+        "title": "Contemporary exclusion report",
+        "url": "https://abcnews.com/news/story/debris-found-australian-island-missing-flight-370-investigators-40036343"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "excluded-queenscliff-2016",
+    "officialItem": null,
+    "title": "Composite panel — excluded by Boeing and Malaysia Airlines",
+    "location": "Queenscliff, Victoria",
+    "country": "Australia",
+    "lat": -38.275,
+    "lon": 144.66,
+    "coordinatePrecision": "approximate locality",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2016-11",
+    "datePrecision": "month",
+    "classification": "excluded",
+    "assessmentAuthority": "ATSB, Boeing and Malaysia Airlines",
+    "assessmentType": "official exclusion",
+    "notes": "Reported to ATSB in early November 2016. Boeing and Malaysia Airlines assessed photographs and concluded it did not originate from MH370.",
+    "sources": [
+      {
+        "title": "ATSB Operational Search final report, printed pages 111–112",
+        "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=128"
+      }
+    ],
+    "simulationDefault": false
+  },
+  {
+    "id": "excluded-thailand-2016",
+    "officialItem": null,
+    "title": "Large metal fairing — excluded MH370 report",
+    "location": "Pak Phanang coast, Nakhon Si Thammarat",
+    "country": "Thailand",
+    "lat": 8.35,
+    "lon": 100.2,
+    "coordinatePrecision": "region",
+    "coordinateNotes": "Approximate named coastal locality marker, not a surveyed recovery coordinate.",
+    "discovered": "2016-01-23",
+    "datePrecision": "day",
+    "classification": "excluded",
+    "assessmentAuthority": "Malaysian authorities (reported by ANTARA); Mitsubishi",
+    "assessmentType": "reported official exclusion",
+    "notes": "Fishermen found a large curved metal component on 23 January 2016. Malaysian authorities excluded MH370; Mitsubishi considered a Japanese rocket origin likely.",
+    "sources": [
+      {
+        "title": "Contemporary report with Mitsubishi response",
+        "url": "https://www.voanews.com/a/large-metal-chunk-washes-onto-thai-beach-investigation/3161223.html"
+      },
+      {
+        "title": "Malaysian exclusion reported 26 January 2016",
+        "url": "https://www.antaranews.com/berita/542051/puing-di-lepas-pantai-thailand-bukan-mh370"
+      }
+    ],
+    "simulationDefault": false
+  }
+]

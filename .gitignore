@@ -1,0 +1,4 @@
+.DS_Store
+Replicate/data/*.f32
+Download/
+Scratch.nosync/
